@@ -1,0 +1,131 @@
+html {
+  scroll-behavior: smooth;
+}
+#fxd{
+    position: fixed;
+    
+}
+
+.cc{
+    text-align: center;
+}
+.whtbck{
+    background-color: aliceblue;
+    border-radius: 25%;
+}
+.d1bck{
+    background-color: none;
+}
+.ortxt{
+    color: #F7E396;
+}
+.hcont{
+    display: grid;
+    font-family: 'Ubuntu Mono', monospace;
+}
+.second{
+    width: 100%;
+  height: 100vh;
+    background-image: url(./Assets/digital-art-beautiful-mountains.jpg);
+    background-size: cover;       /* make the image fill the div */
+  background-position: center;  /* keep it centered */
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: column;         /* stack boxes vertical */
+  justify-content: start;        /* center vertically */
+  align-items: center;            /* center horizontally */
+  gap: 10px;   
+}
+.boxxx {
+  
+  color: rgb(231, 231, 231);
+  font-size: 28px;
+  border-radius: 8px;
+}
+
+.title-box {
+  font-family: "Italianno", cursive;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 70pt;
+  margin-top:100px;
+  
+}
+
+.subtitle-box {
+  font-size: 20pt;
+  font-family: "Merienda", cursive;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+
+}
+.underline{
+text-decoration: underline;
+}
+.nav-link{
+    color: #F7E396;
+}
+.hc{
+    color:#B95E82;
+    background-color: #F7E396;
+    border-radius: 25%;
+    font-weight: bold;
+}
+
+@media (max-height:400px){
+    .title-box{
+        margin-top: 5px;
+        font-size: 30pt;
+    }
+    .subtitle-box{
+        font-size: 10pt;
+    }
+}
+.pp{
+    border-radius: 40%;
+}
+.htxt{
+     font-family: "Merienda", cursive;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  text-align: center;
+}
+.lead{
+    text-align: justify;
+}
+#about{
+    background-image: url(./Assets/zigzagz.png);
+      background-size: cover;       /* make the image fill the div */
+  background-position: center;  /* keep it centered */
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+#prj{
+    background: linear-gradient(300deg, #F29AAE30, #C2E2FA30, #6d1bbe30);
+  background-size: 180% 180%;
+  animation: gradient-animation 15s ease infinite;
+  
+}
+.hg{
+    color:#f7e496be;
+    text-decoration: underline;
+    text-decoration-color:#B95E82 ;
+    border-radius: 30%;
+    font-weight: normal;
+}
+.guas{
+     background: linear-gradient(180deg,  #F7E396, #B95E82, #853dcd); /* gradient colors */
+    
+  -webkit-background-clip: text; /* clip background to text */
+  -webkit-text-fill-color: transparent; /* make text itself transparent */
+  font-size: 35px;
+  font-weight: bold;
+}
